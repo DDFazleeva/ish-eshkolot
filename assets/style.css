@@ -164,93 +164,32 @@ footer {
 .banner + .page { padding-top: 1rem; }
 
 
-/* ===== БЛОК "ОБ АВТОРЕ" ===== */
+/* ===== Обо мне ===== */
 .about {
-  max-width: 1080px;
+  width: min(760px, 100% - 2.5rem);
   margin: 0 auto;
-  padding: 3.5rem 1.5rem 1rem;
+  padding: 4rem 0 1rem;
+  text-align: center;
 }
+.about h2 { font-size: 2.6rem; color: var(--gold); }
+.about h3 {
+  font-size: 1.6rem; color: var(--gold);
+  margin: 2.5rem 0 1rem; padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.about ul { list-style: none; }
+.about li { margin-bottom: 1.6rem; }
 
-.about-head {
-  display: flex;
-  align-items: baseline;
-  gap: 1.2rem;
-  margin-bottom: 2rem;
-  border-bottom: 1px solid var(--line, #2a2621);
-  padding-bottom: 0.8rem;
+.olymp {
+  display: block; margin: 0 auto .6rem;
+  width: 64px; height: 64px; object-fit: contain;
+  padding: 7px; border-radius: 50%;
+  background: var(--sand);
+  animation: float 4s ease-in-out infinite;
+  transition: scale .4s, rotate .4s, box-shadow .4s;
 }
-
-.about-kicker {
-  font-size: 0.75rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--accent, #c9a86a);
+.about li:hover .olymp {
+  scale: 1.18; rotate: -6deg;
+  box-shadow: 0 0 24px rgba(207,169,104,.8);
 }
-
-.about h2 {
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
-  font-weight: 500;
-  color: var(--text, #ece7df);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 0;
-  border-top: 1px solid var(--line, #2a2621);
-}
-
-.about-col {
-  padding: 1.6rem 1.4rem 1.8rem 0;
-  border-bottom: 1px solid var(--line, #2a2621);
-}
-
-.about-col:not(:last-child) {
-  border-right: 1px solid var(--line, #2a2621);
-}
-
-.about-col:nth-child(2n) {
-  padding-left: 1.4rem;
-}
-
-.about-col h3 {
-  font-size: 1.15rem;
-  font-weight: 500;
-  color: var(--accent, #c9a86a);
-  margin-bottom: 0.9rem;
-  letter-spacing: 0.01em;
-}
-
-.about-col ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.about-col li {
-  position: relative;
-  padding-left: 1rem;
-  color: var(--text-dim, #a89f92);
-  font-size: 0.95rem;
-  line-height: 1.55;
-  margin-bottom: 0.55rem;
-}
-
-.about-col li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.62em;
-  width: 5px;
-  height: 1px;
-  background: var(--accent-soft, #8a744c);
-}
-
-@media (max-width: 780px) {
-  .about-col:not(:last-child) {
-    border-right: none;
-  }
-  .about-col:nth-child(2n) {
-    padding-left: 0;
-  }
-}
+@keyframes float { 50% { translate: 0 -6px; } }
