@@ -193,3 +193,15 @@ footer {
   box-shadow: 0 0 24px rgba(207,169,104,.8);
 }
 @keyframes float { 50% { translate: 0 -6px; } }
+
+/* значки слева от текста */
+.about li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.olymp {
+  margin: 0;
+  flex-shrink: 0;
+}
