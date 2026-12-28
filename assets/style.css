@@ -160,5 +160,5 @@ footer {
 .banner-music     { --photo: url("music.jpg"); }
 .banner-poetry    { --photo: url("poetry.jpg"); }
 .banner-social    { --photo: url("social.jpg"); }
-.banner-geography { --photo: url("geography.jpg"); }
+.banner-geography { --photo: url("geography.jpeg"); }
 .banner + .page { padding-top: 1rem; }
