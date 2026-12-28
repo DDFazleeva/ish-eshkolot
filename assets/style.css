@@ -162,3 +162,95 @@ footer {
 .banner-social    { --photo: url("social.jpg"); }
 .banner-geography { --photo: url("geography.jpg"); }
 .banner + .page { padding-top: 1rem; }
+
+
+/* ===== БЛОК "ОБ АВТОРЕ" ===== */
+.about {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 1rem;
+}
+
+.about-head {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--line, #2a2621);
+  padding-bottom: 0.8rem;
+}
+
+.about-kicker {
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--accent, #c9a86a);
+}
+
+.about h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 500;
+  color: var(--text, #ece7df);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--line, #2a2621);
+}
+
+.about-col {
+  padding: 1.6rem 1.4rem 1.8rem 0;
+  border-bottom: 1px solid var(--line, #2a2621);
+}
+
+.about-col:not(:last-child) {
+  border-right: 1px solid var(--line, #2a2621);
+}
+
+.about-col:nth-child(2n) {
+  padding-left: 1.4rem;
+}
+
+.about-col h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--accent, #c9a86a);
+  margin-bottom: 0.9rem;
+  letter-spacing: 0.01em;
+}
+
+.about-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.about-col li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--text-dim, #a89f92);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 0.55rem;
+}
+
+.about-col li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5px;
+  height: 1px;
+  background: var(--accent-soft, #8a744c);
+}
+
+@media (max-width: 780px) {
+  .about-col:not(:last-child) {
+    border-right: none;
+  }
+  .about-col:nth-child(2n) {
+    padding-left: 0;
+  }
+}
